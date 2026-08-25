@@ -91,8 +91,8 @@ const ProjectsPage = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex w-fit items-center gap-2 rounded-full bg-[#F64900] px-6 py-3 font-[Manrope] text-sm font-medium text-white transition-all duration-500 ease-out hover:-translate-y-0.5 hover:bg-[#EA580C]"
-              >
-                Read Case Study
+                 >
+                Live Preview
                 <HiArrowUpRight className="h-4 w-4" />
               </a>
             </div>
