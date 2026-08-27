@@ -11,8 +11,8 @@ export const projects = [
     year: "2026",
     image: "/images/fastfood.jfif",
     liveUrl: "https://tasty-bites-website-jet.vercel.app",
-    caseStudyUrl: "#",
-    githubUrl: "#",
+    caseStudyUrl: "https://tasty-bites-website-jet.vercel.app",
+    githubUrl: "https://github.com/Takuemse/TastyFoods-web-project.git",
     featured: true,
   },
  
@@ -29,14 +29,14 @@ export const projects = [
     role: "Frontend Developer",
     year: "2026",
     image: "/images/foodweb1.jfif",
-    liveUrl: "http://localhost:5175",
-    caseStudyUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://scoop-story-website.vercel.app/",
+    caseStudyUrl: "https://scoop-story-website.vercel.app/",
+    githubUrl: "https://github.com/Takuemse/ice-cream-food-web.git",
     featured: true,
   },
    
   {
-    id: 2,
+    id: 3,
     slug: "simple-store",
     title: "Simple Store",
     category:"development",
@@ -53,7 +53,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 3,
+    id: 4,
     slug: "portfolio",
     title: "Personal Portfolio",
     category: "development",
@@ -70,7 +70,7 @@ export const projects = [
   },
 
    {
-    id: 4,
+    id: 5,
     slug: "zuva-rescue",
     title: "Zuva Rescue",
     category:"design",
@@ -87,7 +87,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 5,
+    id: 6,
     slug: "zimfresh",
     title: "ZimFresh",
     category:"marketing",
