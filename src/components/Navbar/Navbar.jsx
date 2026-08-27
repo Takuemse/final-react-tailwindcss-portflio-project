@@ -5,6 +5,7 @@ import Logo from "./Logo";
 import Navigation from "../Navigation/Navigation";
 import ResumeButton from "./ResumeButton";
 import MobileMenu from "./MobileMenu";
+import ThemeToggle from "../ThemeToggle/ThemeToggle";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -30,7 +31,7 @@ const Navbar = () => {
       <header
         className={`fixed top-0 z-40 w-full transition-all duration-300 ${
           isScrolled
-            ? "border-b border-[#2E2E2E] bg-[#0A0A0A]/80 backdrop-blur-md"
+            ? "border-b border-[var(--color-border)] bg-[var(--color-bg)]/80 backdrop-blur-md"
             : "bg-transparent"
         }`}
       >
@@ -41,17 +42,21 @@ const Navbar = () => {
             <Navigation activeSection={getActiveSection()} />
           </div>
 
-          <div className="hidden md:block">
+          <div className="hidden items-center gap-4 md:flex">
+            <ThemeToggle />
             <ResumeButton />
           </div>
 
-          <button
-            onClick={() => setIsMenuOpen(true)}
-            aria-label="Open menu"
-            className="text-white md:hidden"
-          >
-            <HiBars3 className="h-7 w-7" />
-          </button>
+          <div className="flex items-center gap-3 md:hidden">
+            <ThemeToggle />
+            <button
+              onClick={() => setIsMenuOpen(true)}
+              aria-label="Open menu"
+              className="text-[var(--color-text)]"
+            >
+              <HiBars3 className="h-7 w-7" />
+            </button>
+          </div>
         </nav>
       </header>
 

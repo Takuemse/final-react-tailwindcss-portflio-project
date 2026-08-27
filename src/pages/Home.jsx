@@ -9,7 +9,7 @@ import Contact from "../sections/Contact";
 
 const Home = () => {
   return (
-    <main className="bg-[#0A0A0A]">
+    <main className="bg-[var(--color-bg)] transition-colors duration-300">
       <Hero />
       <About />
       <Philosophy />

@@ -8,26 +8,26 @@ const ProjectCard = ({ project }) => {
       <a href={caseStudyUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#2E2E2E] bg-[#171717] transition-all duration-300 hover:border-[#F64900]/50 hover:-translate-y-1"
+      className="group relative flex flex-col overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] transition-all duration-300 hover:border-[var(--color-accent)]/50 hover:-translate-y-1"
     >
-      <div className="relative aspect-video w-full overflow-hidden bg-[#1E1E1E]">
+      <div className="relative aspect-video w-full overflow-hidden bg-[var(--color-surface-alt)]">
         <img
           src={image}
           alt={title}
           className="h-full w-full object-cover transition-transform duration-500"
         />
-        <div className="absolute inset-0 bg-linear-to-t from-[#0A0A0A] via-transparent to-transparent opacity-60" />
+        <div className="absolute inset-0 bg-linear-to-t from-[var(--color-bg)] via-transparent to-transparent opacity-60" />
       </div>
 
       <div className="flex flex-1 flex-col gap-4 p-6">
         <div className="flex items-start justify-between gap-4">
-          <h3 className="font-[Space_Grotesk] text-xl font-semibold text-white">
+          <h3 className="font-[Space_Grotesk] text-xl font-semibold text-[var(--color-text)]">
             {title}
           </h3>
-          <HiArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-[#A1A1AA] transition-all duration-300 group-hover:text-[#F64900] group-hover:translate-x-1 group-hover:-translate-y-1" />
+          <HiArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-[var(--color-text-muted)] transition-all duration-300 group-hover:text-[var(--color-accent-text)] group-hover:translate-x-1 group-hover:-translate-y-1" />
         </div>
 
-        <p className="font-[Manrope] text-sm leading-relaxed text-[#A1A1AA]">
+        <p className="font-[Manrope] text-sm leading-relaxed text-[var(--color-text-muted)]">
           {tagline}
         </p>
 
@@ -35,7 +35,7 @@ const ProjectCard = ({ project }) => {
           {tags.map((tag) => (
             <span
               key={tag}
-              className="rounded-full border border-[#2E2E2E] bg-[#0A0A0A] px-3 py-1 font-[Manrope] text-xs text-[#A1A1AA] transition-colors duration-300 group-hover:border-[#F64900]/30 group-hover:text-white"
+              className="rounded-full border border-[var(--color-border)] bg-[var(--color-bg)] px-3 py-1 font-[Manrope] text-xs text-[var(--color-text-muted)] transition-colors duration-300 group-hover:border-[var(--color-accent)]/30 group-hover:text-[var(--color-text)]"
             >
               {tag}
             </span>

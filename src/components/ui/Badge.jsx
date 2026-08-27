@@ -1,7 +1,7 @@
 const Badge = ({ children, className = "" }) => {
   return (
     <span
-      className={`inline-flex items-center rounded-full border border-[#2E2E2E] bg-[#171717] px-3 py-1 font-[Manrope] text-xs font-medium text-[#A1A1AA] ${className}`}
+      className={`inline-flex items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1 font-[Manrope] text-xs font-medium text-[var(--color-text-muted)] ${className}`}
     >
       {children}
     </span>

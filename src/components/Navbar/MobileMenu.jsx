@@ -5,7 +5,7 @@ import ResumeButton from "./ResumeButton";
 const MobileMenu = ({ isOpen, onClose }) => {
   return (
     <div
-      className={`fixed inset-0 z-50 bg-[#0A0A0A] transition-transform duration-300 md:hidden ${
+      className={`fixed inset-0 z-50 bg-[var(--color-bg)] transition-transform duration-300 md:hidden ${
         isOpen ? "translate-x-0" : "translate-x-full"
       }`}
     >
@@ -13,7 +13,7 @@ const MobileMenu = ({ isOpen, onClose }) => {
         <button
           onClick={onClose}
           aria-label="Close menu"
-          className="text-white transition-colors duration-300 hover:text-[#F64900]"
+          className="text-[var(--color-text)] transition-colors duration-300 hover:text-[var(--color-accent-text)]"
         >
           <HiXMark className="h-7 w-7" />
         </button>

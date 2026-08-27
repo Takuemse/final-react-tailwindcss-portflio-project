@@ -8,12 +8,12 @@ const Hero = () => {
       <div className="mx-auto max-w-7xl">
         
 
-        <h1 className="max-w-3xl font-[Space_Grotesk] text-4xl font-bold leading-tight text-white sm:text-5xl md:text-6xl">
+        <h1 className="max-w-3xl font-[Space_Grotesk] text-4xl font-bold leading-tight text-[var(--color-text)] sm:text-5xl md:text-6xl">
           I build clean, functional interfaces with{" "}
-          <span className="text-[#F64900]">purpose</span>.
+          <span className="text-[var(--color-accent-text)]">purpose</span>.
         </h1>
 
-        <p className="mt-6 max-w-xl font-[Manrope] text-base text-[#A1A1AA] md:text-lg">
+        <p className="mt-6 max-w-xl font-[Manrope] text-base text-[var(--color-text-muted)] md:text-lg">
           Software Developer and Product Designer based in Harare, Zimbabwe.
           I design and build web products with real-world relevance starting 
           with the problems people actually have.

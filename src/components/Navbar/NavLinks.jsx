@@ -11,7 +11,9 @@ const NavLinks = ({ onLinkClick, className = "" }) => {
             onClick={onLinkClick}
             className={({ isActive }) =>
               `font-[Manrope] text-sm font-medium transition-colors duration-300 ${
-                isActive ? "text-[#F64900]" : "text-[#A1A1AA] hover:text-white"
+                isActive
+                  ? "text-[var(--color-accent-text)]"
+                  : "text-[var(--color-text-muted)] hover:text-[var(--color-text)]"
               }`
             }
           >

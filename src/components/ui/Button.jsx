@@ -14,10 +14,10 @@ const Button = ({
 
   const variants = {
     primary:
-      "bg-[#F64900] text-white hover:bg-[#EA580C] hover:-translate-y-0.5",
+      "bg-[var(--color-accent)] text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)] hover:-translate-y-0.5",
     secondary:
-      "border border-[#2E2E2E] text-white hover:border-[#F64900] hover:text-[#F64900]",
-    ghost: "text-[#A1A1AA] hover:text-white",
+      "border border-[var(--color-border)] text-[var(--color-text)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent-text)]",
+    ghost: "text-[var(--color-text-muted)] hover:text-[var(--color-text)]",
   };
 
   const styles = `${baseStyles} ${variants[variant]} ${className}`;

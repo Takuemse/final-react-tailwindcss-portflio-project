@@ -18,12 +18,14 @@ const Navigation = ({ activeSection }) => {
             key={id}
             to={path}
             className={`group relative py-2 font-[Manrope] text-sm font-medium transition-colors duration-300 ${
-              isActive ? "text-white" : "text-[#A1A1AA] hover:text-white"
+              isActive
+                ? "text-[var(--color-text)]"
+                : "text-[var(--color-text-muted)] hover:text-[var(--color-text)]"
             }`}
           >
             {label}
             <span
-              className={`absolute bottom-0 left-0 h-[1.5px] w-full origin-center bg-[#F64900] transition-transform duration-300 ease-out ${
+              className={`absolute bottom-0 left-0 h-[1.5px] w-full origin-center bg-[var(--color-accent)] transition-transform duration-300 ease-out ${
                 isActive
                   ? "scale-x-100"
                   : "scale-x-0 group-hover:scale-x-100"

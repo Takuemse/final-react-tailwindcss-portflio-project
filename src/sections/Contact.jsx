@@ -63,12 +63,12 @@ const Contact = () => {
         
         <div className="lg:col-span-7">
           {isSubmitted ? (
-            <div className="flex h-full flex-col items-center justify-center gap-3 rounded-2xl border border-[#2E2E2E] bg-[#171717] p-10 text-center">
-              <HiOutlineCheckCircle className="h-10 w-10 text-[#F64900]" />
-              <h3 className="font-[Space_Grotesk] text-xl font-semibold text-white">
+            <div className="flex h-full flex-col items-center justify-center gap-3 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-10 text-center">
+              <HiOutlineCheckCircle className="h-10 w-10 text-[var(--color-accent-text)]" />
+              <h3 className="font-[Space_Grotesk] text-xl font-semibold text-[var(--color-text)]">
                 Message Sent
               </h3>
-              <p className="font-[Manrope] text-sm text-[#A1A1AA]">
+              <p className="font-[Manrope] text-sm text-[var(--color-text-muted)]">
                 Thanks for reaching out I'll get back to you soon.
               </p>
             </div>
@@ -81,7 +81,7 @@ const Contact = () => {
                 onChange={handleChange}
                 placeholder="Your name"
                 required
-                className="rounded-xl border border-[#2E2E2E] bg-[#171717] px-5 py-3 font-[Manrope] text-white placeholder:text-[#A1A1AA] focus:border-[#F64900] focus:outline-none focus:ring-2 focus:ring-[#F64900]/20"
+                className="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-3 font-[Manrope] text-[var(--color-text)] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-accent)] focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]/20"
               />
               <input
                 type="email"
@@ -90,7 +90,7 @@ const Contact = () => {
                 onChange={handleChange}
                 placeholder="Your email"
                 required
-                className="rounded-xl border border-[#2E2E2E] bg-[#171717] px-5 py-3 font-[Manrope] text-white placeholder:text-[#A1A1AA] focus:border-[#F64900] focus:outline-none focus:ring-2 focus:ring-[#F64900]/20"
+                className="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-3 font-[Manrope] text-[var(--color-text)] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-accent)] focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]/20"
               />
               <textarea
                 name="message"
@@ -99,7 +99,7 @@ const Contact = () => {
                 placeholder="Your message"
                 required
                 rows={6}
-                className="resize-none rounded-xl border border-[#2E2E2E] bg-[#171717] px-5 py-3 font-[Manrope] text-white placeholder:text-[#A1A1AA] focus:border-[#F64900] focus:outline-none focus:ring-2 focus:ring-[#F64900]/20"
+                className="resize-none rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-3 font-[Manrope] text-[var(--color-text)] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-accent)] focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]/20"
               />
               <Button type="submit" variant="primary" className="self-start">
                 Send Message
@@ -112,14 +112,14 @@ const Contact = () => {
         {/* Right Column: Cards */}
         <div className="flex flex-col gap-6 lg:col-span-5">
           {/* Status Box (With Static Status Indicator Dot) */}
-          <div className="rounded-2xl border border-[#2E2E2E] bg-[#171717] p-6">
+          <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6">
             <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#F64900]" />
-              <span className="font-[Manrope] text-xs font-medium uppercase tracking-wider text-[#F64900]">
+              <span className="h-2 w-2 rounded-full bg-[var(--color-accent)]" />
+              <span className="font-[Manrope] text-xs font-medium uppercase tracking-wider text-[var(--color-accent-text)]">
                 Current Status
               </span>
             </div>
-            <p className="mt-4 font-[Manrope] text-sm leading-relaxed text-[#A1A1AA]">
+            <p className="mt-4 font-[Manrope] text-sm leading-relaxed text-[var(--color-text-muted)]">
               Actively learning, building, and open to new opportunities.
               Currently deep in frontend development always glad to talk
               through a project or idea.
@@ -134,15 +134,15 @@ const Contact = () => {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-2xl border border-[#2E2E2E] bg-[#171717]/60 p-5 backdrop-blur-sm transition-all duration-300 hover:border-[#F64900]/40"
+                className="group flex items-center justify-between rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)]/60 p-5 backdrop-blur-sm transition-all duration-300 hover:border-[var(--color-accent)]/40"
               >
                 <div className="flex items-center gap-4">
-                  <Icon className="h-5 w-5 text-[#A1A1AA] transition-colors duration-300 group-hover:text-[#F64900]" />
+                  <Icon className="h-5 w-5 text-[var(--color-text-muted)] transition-colors duration-300 group-hover:text-[var(--color-accent-text)]" />
                   <div>
-                    <p className="font-[Space_Grotesk] text-sm font-semibold text-white">
+                    <p className="font-[Space_Grotesk] text-sm font-semibold text-[var(--color-text)]">
                       {label}
                     </p>
-                    <p className="font-[Manrope] text-xs text-[#A1A1AA]">
+                    <p className="font-[Manrope] text-xs text-[var(--color-text-muted)]">
                       {handle}
                     </p>
                   </div>

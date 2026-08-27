@@ -15,20 +15,20 @@ const Certificates = () => {
             href={cert.credentialUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center justify-between rounded-2xl border border-[#2E2E2E] bg-[#171717] p-6 transition-all duration-300 hover:border-[#F64900]/50"
+            className="group flex items-center justify-between rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6 transition-all duration-300 hover:border-[var(--color-accent)]/50"
           >
             <div className="flex items-center gap-4">
-              <HiOutlineAcademicCap className="h-6 w-6 text-[#F64900]" />
+              <HiOutlineAcademicCap className="h-6 w-6 text-[var(--color-accent-text)]" />
               <div>
-                <h3 className="font-[Space_Grotesk] text-base font-semibold text-white">
+                <h3 className="font-[Space_Grotesk] text-base font-semibold text-[var(--color-text)]">
                   {cert.title}
                 </h3>
-                <p className="font-[Manrope] text-sm text-[#A1A1AA]">
+                <p className="font-[Manrope] text-sm text-[var(--color-text-muted)]">
                   {cert.issuer} · {cert.date}
                 </p>
               </div>
             </div>
-            <HiArrowUpRight className="h-5 w-5 text-[#A1A1AA] transition-all duration-300 group-hover:text-[#F64900] group-hover:translate-x-1 group-hover:-translate-y-1" />
+            <HiArrowUpRight className="h-5 w-5 text-[var(--color-text-muted)] transition-all duration-300 group-hover:text-[var(--color-accent-text)] group-hover:translate-x-1 group-hover:-translate-y-1" />
           </a>
         ))}
       </div>

@@ -32,13 +32,13 @@ const Philosophy = () => {
         {principles.map(({ id, icon: Icon, title, description }) => (
           <div
             key={id}
-            className="rounded-2xl border border-[#2E2E2E] bg-[#171717] p-6 transition-all duration-300 hover:border-[#F64900]/50"
+            className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6 transition-all duration-300 hover:border-[var(--color-accent)]/50"
           >
-            <Icon className="h-8 w-8 text-[#F64900]" />
-            <h3 className="mt-4 font-[Space_Grotesk] text-lg font-semibold text-white">
+            <Icon className="h-8 w-8 text-[var(--color-accent-text)]" />
+            <h3 className="mt-4 font-[Space_Grotesk] text-lg font-semibold text-[var(--color-text)]">
               {title}
             </h3>
-            <p className="mt-2 font-[Manrope] text-sm text-[#A1A1AA]">{description}</p>
+            <p className="mt-2 font-[Manrope] text-sm text-[var(--color-text-muted)]">{description}</p>
           </div>
         ))}
       </div>
