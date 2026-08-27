@@ -1,6 +1,25 @@
 export const projects = [
  {
     id: 1,
+    slug: "tasty-bites",
+    title: "TastyBites",
+    category: "development",
+    tagline: "Delicious Food, Delivered Fast",
+    description: "A responsive food ordering web application built with React and Tailwind CSS, featuring real-time search, category filtering across burgers, pizzas, and shwarmas, and detailed views backed by a mock REST API.",
+    tags: ["React", "Tailwind CSS", "json-server"],
+    role: "Frontend Developer",
+    year: "2026",
+    image: "/images/fastfood.jfif",
+    liveUrl: "https://tasty-bites-website-jet.vercel.app",
+    caseStudyUrl: "#",
+    githubUrl: "#",
+    featured: true,
+  },
+ 
+  {
+
+  
+    id: 2,
     slug: "scoop-story",
     title: "Scoop Story",
     category: "development",
