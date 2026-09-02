@@ -22,17 +22,17 @@ const About = () => {
               technical execution of an engineer because the best
               interfaces need both. Projects like{" "}
               <span className="text-[var(--color-accent-text)] underline underline-offset-4">
-                Zuva Rescue
+                Tsvaga
               </span>{" "}
               started as a UX problem before they became a line of code.
             </p>
             <p className="font-[Manrope] text-base leading-relaxed text-[var(--color-text-muted)] md:text-lg">
-              What drives me is building things with local relevance 
+              What drives me is building things with local relevance: 
               software that solves real problems for people in Zimbabwe.{" "}
               <span className="text-[var(--color-accent-text)] underline underline-offset-4">
                 Simple Store
               </span>{" "}
-              reflects that directly: a platform built for context, not just
+              reflects that directly a platform built for context, not just
               for a portfolio. Every project here starts with the user's
               actual situation before a single component gets written.
             </p>
@@ -71,7 +71,6 @@ const About = () => {
             <div className="absolute inset-0 bg-[var(--color-bg)]/60" />
 
             <div className="relative flex items-center justify-between border-b border-[var(--color-border)] bg-[var(--color-surface)]/80 px-4 py-3">
-             
               <span className="font-mono text-[10px] text-[var(--color-text-muted)]">
                 inspect_layout.tsx
               </span>

@@ -1,6 +1,42 @@
 export const projects = [
+
+  
+{
+  id: 1,
+  slug: "tsvaga",
+  title: "Tsvaga",
+  category: "development",
+  tagline: "Connecting Job Seekers and Employers",
+  description: "A full-stack opportunity and recruitment platform. Features a React and Tailwind CSS frontend with role-based navigation and job filtering, backed by a Node.js and Express REST API powered by PostgreSQL and Prisma ORM for robust data management, JWT authentication, and admin analytics.",
+  tags: ["React", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Prisma"],
+  role: "Full-Stack Developer",
+  year: "2026",
+  image: "/images/tsvaga.jfif",
+  liveUrl: "https://tsvaga-web.vercel.app/",
+  caseStudyUrl: "https://tsvaga-web.vercel.app/",
+  githubUrl: "https://github.com/Takuemse/Tsvaga-web.git",
+  featured: true,
+},
+  
+{
+  id: 2,
+  slug: "velaris",
+  title: "Velaris",
+  category: "development",
+  tagline: "Connecting Job Seekers and Employers",
+  description: "A full-stack opportunity and recruitment platform. Features a React and Tailwind CSS frontend with role-based navigation and job filtering, backed by a Node.js and Express REST API powered by PostgreSQL and Prisma ORM for robust data management, JWT authentication, and admin analytics.",
+  tags: ["React", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Prisma"],
+  role: "Full-Stack Developer",
+  year: "2026",
+  image: "/images/velaris.jfif",
+  liveUrl: "https://tsvaga-web.vercel.app/",
+  caseStudyUrl: "https://tsvaga-web.vercel.app/",
+  githubUrl: "https://github.com/Takuemse/Tsvaga-web.git",
+  featured: true,
+},
  {
-    id: 1,
+
+    id: 3,
     slug: "tasty-bites",
     title: "TastyBites",
     category: "development",
@@ -19,7 +55,7 @@ export const projects = [
   {
 
   
-    id: 2,
+    id: 4,
     slug: "scoop-story",
     title: "Scoop Story",
     category: "development",
@@ -35,7 +71,7 @@ export const projects = [
     featured: true,
   },
    {
-    id: 3,
+    id: 5,
     slug: "portfolio",
     title: "Personal Portfolio",
     category: "development",
@@ -52,7 +88,7 @@ export const projects = [
   },
    
   {
-    id: 4,
+    id: 6,
     slug: "simple-store",
     title: "Simple Store",
     category:"development",
@@ -71,7 +107,7 @@ export const projects = [
   
 
    {
-    id: 5,
+    id: 7,
     slug: "zuva-rescue",
     title: "Zuva Rescue",
     category:"design",
@@ -88,7 +124,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 6,
+    id: 8,
     slug: "zimfresh",
     title: "ZimFresh",
     category:"marketing",
