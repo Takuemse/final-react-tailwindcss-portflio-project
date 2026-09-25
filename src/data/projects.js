@@ -14,29 +14,55 @@ export const projects = [
   image: "/images/tsvaga.jfif",
   liveUrl: "https://tsvaga-web.vercel.app/",
   caseStudyUrl: "https://tsvaga-web.vercel.app/",
+  githubUrl: "https://github.com/Takuemse/oak-foundation",
+  featured: true,
+},
+{
+  id: 2,
+  slug: "oak",
+  title: "OAK FOUNDATION EVENT PLATFORM",
+  category: "development",
+  tagline: "QR Check-In & Live Attendance for a Real Partner Event",
+  description: "A live event-attendance platform built for the OAK Zimbabwe Foundation's Partner Gathering (~110 attendees). Attendees register and receive a unique QR code with no login required; the coordination team scans QR codes via any phone's browser camera to record check-in and drive a live headcount dashboard. Built with Next.js (App Router) and TypeScript, backed by Supabase for the database, auth, and storage — including a two-tier admin RBAC system (Coordination Team / Lead Organizer) enforced through Postgres Row-Level Security and SECURITY DEFINER functions, so sensitive attendee data (contact, dietary, accessibility, travel details) is protected at the database layer, not just hidden in the UI.",
+  tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Row-Level Security"],
+  role: "Full-Stack Developer",
+  year: "2026",
+  image: "/images/oak-project.png",
+  liveUrl: "https://oak-foundation-one.vercel.app/register",
+  caseStudyUrl: "https://oak-foundation-one.vercel.app/register",
   githubUrl: "https://github.com/Takuemse/Tsvaga-web.git",
   featured: true,
 },
   
+
 {
-  id: 2,
+  id: 3,
   slug: "velaris",
   title: "Velaris",
   category: "development",
-  tagline: "Connecting Job Seekers and Employers",
-  description: "A full-stack opportunity and recruitment platform. Features a React and Tailwind CSS frontend with role-based navigation and job filtering, backed by a Node.js and Express REST API powered by PostgreSQL and Prisma ORM for robust data management, JWT authentication, and admin analytics.",
-  tags: ["React", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Prisma"],
-  role: "Full-Stack Developer",
+  tagline: "A new perspective on electric mobility.",
+  description:
+    "A cinematic luxury automotive concept website for the fictional VELARIS V1 electric vehicle. Built with React, Tailwind CSS, and Motion, the experience combines responsive frontend architecture, scroll-driven storytelling, animated transitions, interactive vehicle experiences, performance visualization, VELARIS OS, interior and charging showcases, and a carefully crafted luxury design system.",
+  tags: [
+    "React",
+    "Tailwind CSS",
+    "Motion",
+    "JavaScript",
+    "Responsive Design",
+    "Interactive UI",
+    "Frontend Architecture",
+  ],
+  role: "Frontend Developer & UI Engineer",
   year: "2026",
   image: "/images/velaris.jfif",
-  liveUrl: "https://tsvaga-web.vercel.app/",
-  caseStudyUrl: "https://tsvaga-web.vercel.app/",
-  githubUrl: "https://github.com/Takuemse/Tsvaga-web.git",
+  liveUrl: "https://velaris-wine.vercel.app/",
+  caseStudyUrl: "https://velaris-wine.vercel.app/",
+  githubUrl: "#",
   featured: true,
 },
  {
 
-    id: 3,
+    id: 4,
     slug: "tasty-bites",
     title: "TastyBites",
     category: "development",
@@ -55,7 +81,7 @@ export const projects = [
   {
 
   
-    id: 4,
+    id: 5,
     slug: "scoop-story",
     title: "Scoop Story",
     category: "development",
@@ -71,7 +97,7 @@ export const projects = [
     featured: true,
   },
    {
-    id: 5,
+    id: 6,
     slug: "portfolio",
     title: "Personal Portfolio",
     category: "development",
@@ -88,7 +114,7 @@ export const projects = [
   },
    
   {
-    id: 6,
+    id: 7,
     slug: "simple-store",
     title: "Simple Store",
     category:"development",
@@ -107,7 +133,7 @@ export const projects = [
   
 
    {
-    id: 7,
+    id: 8,
     slug: "zuva-rescue",
     title: "Zuva Rescue",
     category:"design",
@@ -124,7 +150,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 8,
+    id: 9,
     slug: "zimfresh",
     title: "ZimFresh",
     category:"marketing",
