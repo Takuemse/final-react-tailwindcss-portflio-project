@@ -30,7 +30,7 @@ const About = () => {
               What drives me is building things with local relevance: 
               software that solves real problems for people in Zimbabwe.{" "}
               <span className="text-[var(--color-accent-text)] underline underline-offset-4">
-                Simple Store
+                OAK Foundation Platform
               </span>{" "}
               reflects that directly a platform built for context, not just
               for a portfolio. Every project here starts with the user's
