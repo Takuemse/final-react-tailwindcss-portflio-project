@@ -20,7 +20,7 @@ export const projects = [
 {
   id: 2,
   slug: "oak",
-  title: "OAK FOUNDATION EVENT PLATFORM",
+  title: "OAK Foundation Event Platform",
   category: "development",
   tagline: "QR Check-In & Live Attendance for a Real Partner Event",
   description: "A live event-attendance platform built for the OAK Zimbabwe Foundation's Partner Gathering (~110 attendees). Attendees register and receive a unique QR code with no login required; the coordination team scans QR codes via any phone's browser camera to record check-in and drive a live headcount dashboard. Built with Next.js (App Router) and TypeScript, backed by Supabase for the database, auth, and storage — including a two-tier admin RBAC system (Coordination Team / Lead Organizer) enforced through Postgres Row-Level Security and SECURITY DEFINER functions, so sensitive attendee data (contact, dietary, accessibility, travel details) is protected at the database layer, not just hidden in the UI.",
